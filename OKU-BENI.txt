@@ -1,0 +1,18 @@
+FASTKEY - KURULUM
+=================
+
+1) Bu klasörü bilgisayarınıza kopyalayın (örn. Masaüstü).
+2) "derle.bat" dosyasına çift tıklayın.
+   - Windows "Bu dosyayı açmak istiyor musunuz?" diye sorarsa "Çalıştır" deyin.
+3) Klasörde "FastKey.exe" oluşur. Çift tıklayıp açın.
+   İsterseniz sağ tık > Gönder > Masaüstü (kısayol oluştur).
+
+Neden böyle? Uygulama SİZİN bilgisayarınızda, Windows'un kendi
+derleyicisiyle üretildiği için "internetten indirilmiş bilinmeyen
+program" sayılmaz ve SmartScreen uyarısı çıkmaz. İnternet yok, yönetici
+izni yok, Defender'ı kapatmanız gerekmez.
+
+Verileriniz: %APPDATA%\FastKey\veriler.dat
+Bu dosya Windows hesabınıza özel şifrelenir; başka bilgisayarda veya
+başka kullanıcıda açılamaz. (Yani arkadaşlarınız sizin şifrelerinizi göremez,
+herkesin kendi listesi olur.)
